@@ -1,4 +1,5 @@
-notion-client
+logzero
+notion-client<2.6
 openpyxl
 pandas
 pyyaml
