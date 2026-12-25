@@ -234,7 +234,8 @@ def main():
         help='after count',
     )
     args = parser.parse_args()
-    logger.debug('args: %s', args)
+    # トークンはログに出さない
+    logger.debug('args: %s', {k: v for k, v in vars(args).items() if k != 'token'})
     token = args.token
     if not token:
         token = os.getenv('NOTION_TOKEN')
